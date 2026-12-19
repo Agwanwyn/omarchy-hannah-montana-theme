@@ -9,22 +9,21 @@ A vibrant, glamorous purple & hot-pink Y2K theme for [Omarchy](https://omarchy.o
 Install directly with Omarchy:
 
 ```bash
-omarchy theme install https://github.com/Agwanwyn/HM.git
+omarchy theme install https://github.com/Agwanwyn/omarchy-hannah-montana-theme.git
 omarchy theme set "Hannah Montana"
 ```
 
-Or clone manually into your themes directory:
+Or open `Super + Space → Install → Style → Theme` and paste:
 
-```bash
-git clone https://github.com/Agwanwyn/HM.git ~/.config/omarchy/themes/hannah-montana
-omarchy theme set "Hannah Montana"
+```text
+https://github.com/Agwanwyn/omarchy-hannah-montana-theme
 ```
 
 ## Included Wallpapers
 
-All wallpapers are provided in `.webp` format under `backgrounds/`:
+All wallpapers are provided in `.webp` format (`1920×1080`) under `backgrounds/`:
 
-1. `1-omarchy-gold.webp` — Omarchy logo laid out in sparkling gold rhinestones (`#E8BE1C`) on deep purple (`#4a0e5c`), paired with an animated intro video (`backgrounds/intros/1-omarchy-gold.mp4`).
+1. `1-omarchy-gold.webp` — Omarchy logo laid out in sparkling gold rhinestones (`#E8BE1C`) on deep purple (`#4a0e5c`).
 2. `2-omarchy-white.webp` — Omarchy logo in white diamond rhinestones on soft purple velvet (`#4a0e5c`).
 3. `3-hannah-montana-editorial.webp` — Monochrome hot-pink & dark-purple zine poster with *"You get the best of both worlds"* typography.
 4. `4-hannah-montana-pattern.webp` — Shimmering `#7B1799` purple repeating logo pattern.
@@ -32,7 +31,7 @@ All wallpapers are provided in `.webp` format under `backgrounds/`:
 
 ## Color Palette
 
-Defined in `colors.toml` (dark mode). Omarchy automatically generates matching configs for terminals, `btop`, Hyprland, Neovim, VS Code, the shell, Obsidian, Chromium, fcitx5, and keyboard backlight.
+Defined in `colors.toml` (`mode = "dark"`). Omarchy automatically generates matching configs for terminals, `btop`, Hyprland, Neovim, VS Code, the shell, Obsidian, Chromium, fcitx5, and keyboard backlight.
 
 | Role | Color |
 | --- | --- |
@@ -60,3 +59,7 @@ Omarchy does not currently include a built-in `fastfetch` theme template. To mak
 ## Credits
 
 - Base color palette inspiration: [rosakodu/ppqt-themes/hannah-montana](https://github.com/rosakodu/ppqt-themes/tree/main/hannah-montana)
+
+## License
+
+[MIT](LICENSE)
